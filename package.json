@@ -1,0 +1,35 @@
+{
+  "name": "pg-zero-downtime-migration-lint",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI and pure-JS engine for PostgreSQL DDL migration lock-risk linting, ACCESS EXCLUSIVE detection, and zero-downtime SQL rewrites.",
+  "main": "src/index.js",
+  "bin": {
+    "pg-zero-downtime-migration-lint": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "postgresql",
+    "postgres",
+    "migrations",
+    "ddl",
+    "locks",
+    "zero-downtime",
+    "sql-linter",
+    "database",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Maicol Ortiz / Universo MAO AI",
+  "license": "MIT",
+  "homepage": "https://tools.universomaoai.com/tools/pg-migration-linter/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maicolortz/pg-zero-downtime-migration-lint.git"
+  },
+  "dependencies": {}
+}
